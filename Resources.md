@@ -4,6 +4,7 @@
 * Visual Studio : https://microsoft.github.io/PTVS/
 * Aptana Studio : http://www.aptana.com/
 * Atom+script+python tools : https://atom.io/
+* Others: https://docs.continuum.io/anaconda/ide_integration
 
 ### Online IDE ###
 
