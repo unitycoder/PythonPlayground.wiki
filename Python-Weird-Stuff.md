@@ -1,1 +1,2 @@
-* SIGINT doesnt work on windows (bug in 2.7 version, and only fixed in 3.x) : http://bugs.python.org/issue18040
+* SIGINT doesn't work on windows (bug in 2.7 version, and only fixed in 3.x) : http://bugs.python.org/issue18040
+* SELECT doesn't work on windows : http://www.binarytides.com/code-chat-application-server-client-sockets-python/
