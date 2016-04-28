@@ -1,0 +1,1 @@
+- Get current directory : http://stackoverflow.com/a/13720875
