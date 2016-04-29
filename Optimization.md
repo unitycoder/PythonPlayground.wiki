@@ -1,0 +1,1 @@
+- Getting the Best Performance out of NumPy : http://ipython-books.github.io/featured-01/
