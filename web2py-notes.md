@@ -11,3 +11,7 @@
 `
 - View webpage: 127.0.0.1/yourapp/mypage/
 
+
+### Install packages for web2py
+- If using web2py dev, install to your default python normally: pip install packagename
+
