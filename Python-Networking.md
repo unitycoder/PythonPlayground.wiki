@@ -9,3 +9,6 @@
 
 ## ASYNC (receive & send) ##
 - https://docs.python.org/2/library/asyncore.html#asyncore-example-basic-echo-server
+
+### Socket connect() vs bind()
+- http://stackoverflow.com/questions/27014955/socket-connect-vs-bind
