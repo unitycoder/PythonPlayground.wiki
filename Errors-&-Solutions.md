@@ -3,6 +3,10 @@
 * also installed all these just in case minGW [x]base, [x]fortran, [x]gcc-g++
 
 ### Error: python class AttributeError: '...' object has no attribute '...'
-
 * Attribute doesn't exists (for example self.__myvar, cannot use it unless it has been set first)
 * http://blog.thedigitalcatonline.com/blog/2015/01/12/accessing-attributes-in-python/
+
+### NameError: global name '' is not defined
+* class A and class B
+* Cannot access global myvar (defined inside class A, where myvar is instance of class B)
+* instead, inside class B replace asd = myvar with asd = self
