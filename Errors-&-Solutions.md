@@ -2,3 +2,7 @@
 * Install WinPython 2.7 32bit (works there)
 * also installed all these just in case minGW [x]base, [x]fortran, [x]gcc-g++
 
+### Error: python class AttributeError: '...' object has no attribute '...'
+
+* Attribute doesn't exists (for example self.__myvar, cannot use it unless it has been set first)
+* http://blog.thedigitalcatonline.com/blog/2015/01/12/accessing-attributes-in-python/
