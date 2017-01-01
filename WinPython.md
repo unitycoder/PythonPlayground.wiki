@@ -8,3 +8,9 @@
 - python -m pip freeze > requirements.txt
 - python -m pip install -r requirements.txt --upgrade
 http://stackoverflow.com/a/33667992/5452781
+
+### Upgrading scipy
+- Download wheel file, copy to pip scripts folder
+> python -m pip install scipy-0.18.1-cp27-cp27m-win_amd64.whl
+Error "IOError: [Errno 13] Permission denied: '\\python-2.7.10.amd64\\lib\\site-packages\\numpy\\core\\_dotblas.pyd'"
+- File locked, close all pythons, including IDE's (Spyder)
