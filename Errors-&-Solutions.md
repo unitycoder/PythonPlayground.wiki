@@ -22,3 +22,8 @@
 
 ### TypeError: can only concatenate str (not "numpy.int32") to str
 * not +, use comma: print("sum=", np.sum(r))
+
+### f.write(np.sum(r)+"\n") numpy.core._exceptions.UFuncTypeError: ufunc 'add' did not contain a loop with signature matching types (dtype('<U11'), dtype('<U11')) -> dtype('<U11')
+* convert to int separately,
+* rsum = int(np.sum(r))
+* f.write(str(rsum)+"\n")
