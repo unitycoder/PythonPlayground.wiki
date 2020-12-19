@@ -19,3 +19,6 @@
 
 ### python TypeError: a bytes-like object is required, not 'str'
 * you opened file with 'wb' (binary mode), remove 'b')
+
+### TypeError: can only concatenate str (not "numpy.int32") to str
+* not +, use comma: print("sum=", np.sum(r))
