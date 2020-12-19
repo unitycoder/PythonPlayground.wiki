@@ -12,4 +12,4 @@
 * instead, inside class B replace asd = myvar with asd = self
 
 ### ModuleNotFoundError: No module named 'requests'
-> pip install requests
+* pip install requests
