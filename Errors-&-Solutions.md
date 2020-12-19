@@ -10,3 +10,6 @@
 * class A and class B
 * Cannot access global myvar (defined inside class A, where myvar is instance of class B)
 * instead, inside class B replace asd = myvar with asd = self
+
+### ModuleNotFoundError: No module named 'requests'
+> pip install requests
