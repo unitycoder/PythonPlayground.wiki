@@ -27,3 +27,6 @@
 * convert to int separately,
 * rsum = int(np.sum(r))
 * f.write(str(rsum)+"\n")
+
+### csv writer add extra end of line
+* https://stackoverflow.com/a/3191811/5452781
