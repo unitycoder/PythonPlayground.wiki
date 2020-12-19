@@ -13,3 +13,9 @@
 
 ### ModuleNotFoundError: No module named 'requests'
 * pip install requests
+
+### in loads raise TypeError(f'the JSON object must be str, bytes or bytearray, 'TypeError: the JSON object must be str, bytes or bytearray, not Response
+* result is array? access it with [0] or so
+
+### python TypeError: a bytes-like object is required, not 'str'
+* you opened file with 'wb' (binary mode), remove 'b')
